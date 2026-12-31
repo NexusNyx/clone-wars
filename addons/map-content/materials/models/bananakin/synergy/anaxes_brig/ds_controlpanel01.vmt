@@ -1,9 +1,0 @@
-"vertexlitgeneric"
-
-//texture made by lord trilobite
-{
-	"$basetexture"		"lordtrilobite/ds_controlpanel01"
-   	"$selfillum"		"1"
-   	"$selfillummask"	"lordtrilobite/ds_controlpanel01"
-	"$surfaceprop"		"metal"
-}

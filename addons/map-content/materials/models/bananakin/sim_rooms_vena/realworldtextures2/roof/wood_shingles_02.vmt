@@ -1,9 +1,0 @@
-"VertexLitGeneric"
-{
-	"$basetexture"		"RealWorldTextures2\Roof\wood_shingles_02"
-	"$bumpscale"		"0.700000"
-	"$detail"		"RealWorldTextures2\detail\dt_wood"
-	"$detailblendfactor"		"0.450000"
-	"$detailscale"		"7"
-	"$model"		"1"
-}

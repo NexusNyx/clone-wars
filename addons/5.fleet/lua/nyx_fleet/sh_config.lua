@@ -1,1 +1,0 @@
-NYX.Fleet.Config = {}

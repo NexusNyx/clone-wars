@@ -1,7 +1,0 @@
-"VertexLitGeneric"
-{
-    "$basetexture" "halves\props\goldievenator\greeble3"
-    "$selfillummask" "halves\props\goldievenator\greeble3_env"
-    "$nocull" "1"
-    "$selfillum"	"1"
-}

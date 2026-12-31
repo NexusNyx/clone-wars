@@ -1,6 +1,0 @@
-"LightmappedGeneric"
-{
-	"$basetexture" "shystudios/rb/kamino/rb_kamino_c_v_wall"
-	"$bumpmap" "shystudios/rb/kamino/rb_kamino_c_v_wall_nrm"
-	"$surfaceprop" "Metal"
-}

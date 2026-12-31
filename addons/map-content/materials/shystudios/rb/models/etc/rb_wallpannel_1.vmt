@@ -1,7 +1,0 @@
-"VertexlitGeneric"
-{
-	"$basetexture" "shystudios/rb/models/etc/rb_wallpannel_1"
-	"$bumpmap" "shystudios/rb/models/etc/rb_wallpannel_1_nrm"
-	"$surfaceprop" "Metal"
-	"$selfillum" 1
-}

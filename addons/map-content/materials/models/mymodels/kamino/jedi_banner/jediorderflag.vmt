@@ -1,6 +1,0 @@
-"vertexlitgeneric"
-{
-	"$basetexture" "mytextures/kamino/jediorderflag"
-	"$surfaceprop" "paper"
-	"$translucent" "1"
-}

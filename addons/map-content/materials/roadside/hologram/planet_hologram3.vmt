@@ -1,8 +1,0 @@
-"UnlitGeneric"
-{
-	"$basetexture" "roadside/hologram/planet_hologram3"
-	"$surfaceprop" "no_decal"
-	"$translucent" "1"
-   	"$selfillum"			"1"
-   	"$selfillummask"		"roadside/hologram/planet_hologram1_alpha"
-}

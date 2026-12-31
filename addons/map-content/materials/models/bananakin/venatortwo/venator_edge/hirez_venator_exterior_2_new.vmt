@@ -1,6 +1,0 @@
-"vertexlitgeneric"
-{
-	"$basetexture" "masonstextures/hirez_venator/hirez_venator_exterior_2_new"
-	"$bumpmap" "masonstextures/hirez_venator/hirez_exterior_nrm"
-	"$alphatest" 1
-}

@@ -1,8 +1,0 @@
-"VertexLitGeneric"
-{
-	"$basetexture"		"RealWorldTextures2\Concrete\concrete_39"
-	"$bumpscale"		"0.500000"
-	"$detail"		"RealWorldTextures2\detail\detailconcrete001a"
-	"$detailblendfactor"		"0.400000"
-	"$model"		"1"
-}

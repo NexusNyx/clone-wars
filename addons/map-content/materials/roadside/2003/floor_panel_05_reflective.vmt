@@ -1,9 +1,0 @@
-"LightmappedGeneric"
-{
-	"$basetexture" "roadside/2003/floor_panel_05"
-	"$surfaceprop" "Metal"
-	"$envmap" "env_cubemap"
-	"$envmaptint" "[0.5 0.5 0.5]"
-	"$envmapcontrast" "1"
-	"$bumpmap" "roadside/2003/floor_panel_05_bump"
-}

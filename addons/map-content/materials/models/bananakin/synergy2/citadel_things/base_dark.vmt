@@ -1,6 +1,0 @@
-"vertexlitgeneric"
-{
-	"$basetexture" "bananakin/lothal/base_dark"
-	"$bumpmap" "bananakin/lothal/base_normal"
-	"$surfaceprop" "metal"
-}

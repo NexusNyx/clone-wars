@@ -1,6 +1,0 @@
-"vertexlitgeneric"
-{
-	"$basetexture" "bananakin/lothal/trim_light_white"
-	"$surfaceprop" "computer"
-	"$selfillum" "1"
-}

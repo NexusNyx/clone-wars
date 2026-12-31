@@ -1,8 +1,0 @@
-"VertexLitGeneric"
-{
-	"$basetexture"		"KingPommes/starwars/Venator/hull_light002b"
-	"$surfacprop"		"computer"
-	"$selfillum"		"1"
-	"%notooltexture"		"1"
-	"$model"		"1"
-}

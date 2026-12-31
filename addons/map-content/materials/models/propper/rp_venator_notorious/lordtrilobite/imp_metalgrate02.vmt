@@ -1,7 +1,0 @@
-"VertexLitGeneric"
-{
-	"$basetexture"		"lordtrilobite/imp_metalgrate02"
-	"$alphatest"		"1"
-	"$alphatestreference"		"0.700000"
-	"$model"		"1"
-}
