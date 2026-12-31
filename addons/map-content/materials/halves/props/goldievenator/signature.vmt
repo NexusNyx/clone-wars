@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+    "$basetexture" "halves\props\goldievenator\signature"
+    "$nocull" "1"
+    "$blendtintbybasealpha" "1" 
+    "$blendtintcoloroverbase" "0"
+}

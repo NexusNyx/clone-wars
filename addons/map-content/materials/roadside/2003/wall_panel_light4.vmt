@@ -1,0 +1,11 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "roadside/2003/wall_panel_light4"
+	"$translucent"		"1"
+    "$detail" "roadside/2003/wall_panel_light4"
+	"$detailscale" 		"1"
+    "$detailblendfactor" 	"1"
+    "$detailblendmode" 	"5"
+	"$decal"			"1"
+	"$decalscale"		"0.14"
+}

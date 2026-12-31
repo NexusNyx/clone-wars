@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture"		"bananakin/lothal/trim_light_white"
+	"$selfillum"		"1"
+	"$model"		"1"
+}

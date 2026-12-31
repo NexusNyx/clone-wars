@@ -1,0 +1,33 @@
+"UnlitTwoTexture"
+
+{
+	"$baseTexture" 	"models/c24_v3_interior/candle_001"
+	"$texture2"	"models/c24_v3_interior/candle_flame_mask_001"
+	"$additive"	"1"
+//	"$nofog"	"1"
+//	"$ignorez"	"1"
+
+	"$nocull"	"1"
+
+	"$textureblendmode"	"3" 
+	"Proxies"
+	{
+
+
+		"TextureScroll"
+		{
+			"texturescrollvar" 	"$texture2transform"
+			"texturescrollrate" 	"0.37"
+			"texturescrollangle" 	90
+			"texturescale" 		1
+		}
+		"TextureScroll"
+		{
+			"texturescrollvar" 	"$texture3transform"
+			"texturescrollrate" 	"0.27"
+			"texturescrollangle" 	90
+			"texturescale" 		1
+		}
+
+	}
+}

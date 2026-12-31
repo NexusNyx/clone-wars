@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+    "$basetexture" "halves\props\goldievenator\lights"
+    "$nocull" "1"
+    "$blendtintbybasealpha" "1" 
+    "$blendtintcoloroverbase" "0"
+}

@@ -1,0 +1,28 @@
+function NYX.UI.DrawHeader(panel,text)
+    local DLabel = vgui.Create( "DLabel", panel )
+    DLabel:Dock(TOP)
+    DLabel:DockMargin(12,12,12,12)
+    DLabel:SetFont("StarJediHeader")
+    DLabel:SetText( string.lower(text) )
+    DLabel:SetAutoStretchVertical(true)
+    DLabel:SetContentAlignment( 5)
+end
+function NYX.UI.DrawSubHeader(panel,text)
+    local DLabel = vgui.Create( "DLabel", panel )
+    DLabel:Dock(TOP)
+    DLabel:DockMargin(12,12,12,12)
+    DLabel:SetFont("StarJediSubHeader")
+    DLabel:SetText( string.lower(text) )
+    DLabel:SetAutoStretchVertical(true)
+    DLabel:SetContentAlignment( 5)
+end
+function NYX.UI.DrawParagraph(panel,text)
+    local DLabel = vgui.Create( "DLabel", panel )
+    DLabel:Dock(TOP)
+    DLabel:DockMargin(12,12,12,12)
+    DLabel:SetFont("StarJediParagraph")
+    DLabel:SetText( string.lower(text) )
+    DLabel:SetAutoStretchVertical(true)
+    DLabel:SetContentAlignment( 5)
+end
+

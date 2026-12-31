@@ -1,0 +1,9 @@
+"Sprite"
+//Created by KingPommes
+{
+	"$basetexture" "KingPommes/starwars/DeathStar/planets/tatooine"
+	"$spriteorientation" "vp_parallel"
+	"$spriteorigin" "[ 0.5 0.5 ]"
+	"$translucent" "1"
+	"$nocull" "1"
+}

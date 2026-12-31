@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "halves\props\goldievenator\holotable"
+    "$selfillummask" "halves\props\goldievenator\holotable_env"
+    "$nocull" "1"
+    "$selfillum"	"1"
+}

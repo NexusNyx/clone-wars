@@ -1,0 +1,10 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "bananakin/2003/providence_on"
+	
+	$decal 1
+	$decalscale	1
+	$translucent	1
+
+	"$surfaceprop" metal
+}

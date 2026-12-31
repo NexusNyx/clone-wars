@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture"		"bananakin/2003/jedi_logo"
+	"$decal"		"1"
+	"$decalscale"		"0.750000"
+	"$translucent"		"1"
+	"$model"		"1"
+}

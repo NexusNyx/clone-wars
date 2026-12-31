@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+	"$basetexture" "cydi/tools/cydiwhite"
+	"$selfillum" 1
+	"$nodecal" "1"
+}
+

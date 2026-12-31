@@ -1,0 +1,9 @@
+WindowImposter
+{
+	"$envmap"	"fakesky\sky_nightgloom_04_hdr"
+	"$nofog" "1"
+	"$keywords" "fakesky"
+	"$color" "[1.125 1.125 1.125]"
+	
+	"$surfaceprop" Computer
+}

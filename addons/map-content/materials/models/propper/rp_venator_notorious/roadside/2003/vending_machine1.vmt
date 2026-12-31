@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture"		"roadside/2003/vending_machine1"
+	"$translucent"		"1"
+	"$model"		"1"
+}

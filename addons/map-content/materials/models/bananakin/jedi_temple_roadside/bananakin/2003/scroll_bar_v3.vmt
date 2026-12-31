@@ -1,0 +1,16 @@
+"UnlitGeneric"
+{
+	"$basetexture"		"bananakin/2003/scroll_bar_v3"
+	"$nodecal"		"1"
+	"Proxies"
+	{
+		"TextureScroll"
+		{
+			"texturescrollvar"		"$basetexturetransform"
+			"texturescrollrate"		"0.100000"
+			"texturescrollangle"		"0"
+		}
+	}
+	"$translucent"		"1"
+	"$model"		"1"
+}

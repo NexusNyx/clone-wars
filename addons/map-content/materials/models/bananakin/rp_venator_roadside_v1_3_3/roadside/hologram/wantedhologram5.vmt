@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+	"$basetexture"		"roadside/hologram/wantedhologram5"
+	"$translucent"		"1"
+	"$selfillum"		"1"
+	"$selfillummask"		"roadside/hologram/wantedhologram5_alpha"
+	"$model"		"1"
+}

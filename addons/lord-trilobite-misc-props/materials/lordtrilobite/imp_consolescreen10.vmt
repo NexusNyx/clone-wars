@@ -1,0 +1,9 @@
+"UnLitGeneric"
+
+//texture created by LordTrilobite
+//Nebulon B screen
+{
+	"$basetexture"		"lordtrilobite/starwars/ISD/imp_consolescreen10"
+   	"$selfillum"		"1"
+	"$surfaceprop"		"glass"
+}

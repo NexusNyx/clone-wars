@@ -1,0 +1,19 @@
+"UnLitGeneric"
+
+//texture created by LordTrilobite
+//Lambda shuttle screen
+{
+	"$basetexture"			"lordtrilobite/starwars/ISD/imp_consolescreen5"
+	"$surfaceprop"			"glass"
+   	"$selfillum"			"1"
+
+	"Proxies"
+	{
+		"AnimatedTexture"
+		{
+			"animatedTextureVar"		"$basetexture"
+			"animatedTextureFrameNumVar"	"$frame"
+			"animatedTextureFrameRate"	"1.1"
+		}
+	}
+}

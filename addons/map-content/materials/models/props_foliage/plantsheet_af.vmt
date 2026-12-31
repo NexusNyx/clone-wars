@@ -1,0 +1,9 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/props_foliage/plantsheet_af"
+	"$alphatest" 1
+	"$alphatestreference" ".5"
+	"$color2" "[.8 .8 .8]"
+	"$allowalphatocoverage"	"1"
+	"$nocull" 1
+}

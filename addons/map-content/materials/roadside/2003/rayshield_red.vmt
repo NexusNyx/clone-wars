@@ -1,0 +1,6 @@
+"UnlitGeneric"
+    {
+        "$basetexture" "roadside/2003/rayshield_red"
+		"$translucent" "1"
+		"$surfaceprop" "no_decal"
+    }

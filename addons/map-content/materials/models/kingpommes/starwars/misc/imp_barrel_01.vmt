@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/KingPommes/starwars/misc/imp_barrel_01"
+	"$bumpmap" "models/KingPommes/starwars/misc/imp_barrel_01_normal"
+	
+	"$Phong"			"1"
+	"$PhongBoost"			"1"
+	"$phongexponent"		"20"
+	"$PhongFresnelRanges"		"[.05 .5 1]"
+}

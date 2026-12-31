@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+	"$basetexture"		"bananakin/2003/jedi_lib"
+	"$nodecal"		"1"
+	"$selfillum"		"1"
+	"$model"		"1"
+}

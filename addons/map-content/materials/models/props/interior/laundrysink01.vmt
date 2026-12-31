@@ -1,0 +1,9 @@
+//payne 2013 Feb
+"VertexLitGeneric"
+{
+	"$basetexture" "models/props/interior/laundrysink01"
+	"$envmap" "env_cubemap"
+	"$basealphaenvmapmask" 1
+	"$envmaptint" .4 .4 .4
+
+}

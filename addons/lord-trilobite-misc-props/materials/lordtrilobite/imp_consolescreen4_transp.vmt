@@ -1,0 +1,28 @@
+"UnLitGeneric"
+
+//texture created by LordTrilobite
+//TIE fighter screen
+{
+	"$basetexture"			"lordtrilobite/starwars/ISD/imp_consolescreen4"
+	"$surfaceprop"			"glass"
+   	"$selfillum"			"1"
+	"$additive"			"1"
+
+	"$nocull"			"1"
+	
+	"$normalmapalphaenvmapmask"	"1"
+	"$envmaptint"			"[5.2 5.2 5.2]"
+	"$refractamount"		".60" 
+	"$envmap"			"env_cubemap"
+
+
+	"Proxies"
+	{
+		"AnimatedTexture"
+		{
+			"animatedTextureVar"		"$basetexture"
+			"animatedTextureFrameNumVar"	"$frame"
+			"animatedTextureFrameRate"	"0.7"
+		}
+	}
+} 

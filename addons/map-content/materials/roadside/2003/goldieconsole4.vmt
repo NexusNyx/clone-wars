@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+	"$basetexture" "roadside/2003/goldieconsole4"
+	"$surfaceprop" "no_decal"
+	"$translucent" "1"
+   	"$selfillum"			"1"
+   	"$selfillummask"		"roadside/2003/goldieconsole4_alpha"
+}

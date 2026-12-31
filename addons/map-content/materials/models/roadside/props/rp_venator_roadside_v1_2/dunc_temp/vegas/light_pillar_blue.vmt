@@ -1,0 +1,19 @@
+"VertexLitGeneric"
+{
+	"$color"		"[1 1 1]"
+	"$basetexture"		"dunc_temp\vegas\light_pillar_blue"
+	"$envmap"		"env_cubemap"
+	"$envmaptint"		"[1 1 1]"
+	"$selfillum"		"1"
+	"Proxies"
+	{
+		"sine"
+		{
+			"resultVar"		"$selfillumtint"
+			"sinemin"		"0.700000"
+			"sinemax"		"1.000000"
+			"sineperiod"		"3"
+		}
+	}
+	"$model"		"1"
+}

@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "halves\props\goldievenator\panel1"
+    "$nocull" "1"
+    "$blendtintbybasealpha" "1" 
+    "$blendtintcoloroverbase" "0"
+}

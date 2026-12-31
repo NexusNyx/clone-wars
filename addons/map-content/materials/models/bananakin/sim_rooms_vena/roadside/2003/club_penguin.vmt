@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+	"$basetexture"		"roadside/2003/club_penguin"
+	"$translucent"		"1"
+	"$selfillum"		"1"
+	"$model"		"1"
+}

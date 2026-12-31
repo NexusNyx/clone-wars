@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+	"$basetexture"		"roadside/2003/goldieconsole6"
+	"$translucent"		"1"
+	"$selfillum"		"1"
+	"$selfillummask"		"roadside/2003/goldieconsole6_alpha"
+	"$model"		"1"
+}

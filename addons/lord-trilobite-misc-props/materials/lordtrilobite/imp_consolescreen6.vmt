@@ -1,0 +1,20 @@
+"UnLitGeneric"
+
+//texture created by LordTrilobite
+//Text screen
+{
+	"$basetexture"			"lordtrilobite/starwars/ISD/imp_consolescreen6"
+	"$surfaceprop"			"glass"
+   	"$selfillum"			"1"
+
+
+	"Proxies"
+	{
+		"AnimatedTexture"
+		{
+			"animatedTextureVar"		"$basetexture"
+			"animatedTextureFrameNumVar"	"$frame"
+			"animatedTextureFrameRate"	"1.2"
+		}
+	}
+}

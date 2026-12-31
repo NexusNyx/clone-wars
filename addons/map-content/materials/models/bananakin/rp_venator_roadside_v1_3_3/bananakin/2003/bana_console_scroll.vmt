@@ -1,0 +1,17 @@
+"UnlitGeneric"
+{
+	"$basetexture"		"bananakin/2003/bana_console_scroll"
+	"$nodecal"		"1"
+	"$selfillum"		"1"
+	"$selfillummask"		"bananakin/2003/bana_console_scroll"
+	"Proxies"
+	{
+		"TextureScroll"
+		{
+			"texturescrollvar"		"$basetexturetransform"
+			"texturescrollrate"		"0.100000"
+			"texturescrollangle"		"0"
+		}
+	}
+	"$model"		"1"
+}

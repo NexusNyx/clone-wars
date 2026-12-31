@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+
+//Texture made by Lord Trilobite
+{
+	"$basetexture"		"lordtrilobite/ds_controlpanel01_dirty"
+	"$surfaceprop"		"metal"
+}

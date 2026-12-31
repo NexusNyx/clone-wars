@@ -1,0 +1,6 @@
+UnlitGeneric
+{
+	"$basetexture" "skybox/bana_venatorbk"
+	"$nofog" "1"
+	"$ignorez" "1"
+}

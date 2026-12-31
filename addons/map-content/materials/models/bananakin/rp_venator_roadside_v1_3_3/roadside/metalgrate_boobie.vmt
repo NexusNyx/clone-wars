@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture"		"roadside\metalgrate_boobie"
+	"%compilepassbullets"		"1"
+	"$alphatest"		"1"
+	"$model"		"1"
+}

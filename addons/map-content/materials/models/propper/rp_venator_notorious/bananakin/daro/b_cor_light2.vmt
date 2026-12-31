@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture"		"bananakin/daro/b_cor_light2"
+	"$selfillum"		"1"
+	"$selfillummask"		"bananakin/daro/b_cor_light2"
+	"$model"		"1"
+}

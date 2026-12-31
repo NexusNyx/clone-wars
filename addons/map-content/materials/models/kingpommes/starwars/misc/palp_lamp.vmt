@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+//Created by KingPommes
+{
+	"$basetexture" "models/KingPommes/starwars/misc/palp_lamp"
+	"$model" 1
+	"$selfillum" "1"
+}

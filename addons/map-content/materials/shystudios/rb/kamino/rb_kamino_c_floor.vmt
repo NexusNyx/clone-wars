@@ -1,0 +1,8 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "shystudios/rb/kamino/rb_kamino_c_floor"
+	"$envmap" "env_cubemap"
+	"$envmapmask" "shystudios/rb/kamino/rb_kamino_c_floor_env"
+	"$surfaceprop" "Default"
+	"$envmaptint" "[ 0.3 0.3 0.3 ]"
+}

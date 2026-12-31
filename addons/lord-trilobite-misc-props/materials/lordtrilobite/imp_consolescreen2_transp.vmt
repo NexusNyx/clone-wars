@@ -1,0 +1,19 @@
+"UnLitGeneric"
+
+//texture created by LordTrilobite
+{
+	"$basetexture"			"lordtrilobite/starwars/ISD/imp_consolescreen2"
+	"$surfaceprop"			"glass"
+   	"$selfillum"			"1"
+	"$additive"			"1"
+
+	"$nocull"			"1"
+	
+	"$normalmapalphaenvmapmask"	"1"
+	"$envmaptint"			"[5.2 5.2 5.2]"
+	"$refractamount"		".60" 
+	"$envmap"			"env_cubemap"
+
+
+
+}

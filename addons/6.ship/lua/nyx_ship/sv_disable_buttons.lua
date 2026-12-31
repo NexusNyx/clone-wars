@@ -1,0 +1,5 @@
+hook.Add( "PlayerUse", "NYX.Ship.DisableDefaultButtons", function( ply, ent )
+    print(ent:MapCreationID())
+    print(ent:GetClass())
+    print(ent:GetPos())
+end )

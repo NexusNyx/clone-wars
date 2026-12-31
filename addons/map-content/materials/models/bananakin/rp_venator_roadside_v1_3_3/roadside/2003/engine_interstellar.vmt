@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture"		"roadside/2003/engine_interstellar"
+	"$selfillum"		"1"
+	"$selfillummask"		"roadside/2003/engine_interstellar"
+	"$model"		"1"
+}

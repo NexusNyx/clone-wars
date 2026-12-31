@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+//Created by KingPommes
+{
+	"$basetexture" "models/KingPommes/starwars/emperors_tower/imp_light"
+	"$selfillum" "1"
+}

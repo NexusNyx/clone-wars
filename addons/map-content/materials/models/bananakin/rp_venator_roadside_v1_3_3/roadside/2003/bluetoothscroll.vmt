@@ -1,0 +1,15 @@
+"UnlitGeneric"
+{
+	"$basetexture"		"roadside/2003/bluetoothscroll"
+	"$nodecal"		"1"
+	"Proxies"
+	{
+		"TextureScroll"
+		{
+			"texturescrollvar"		"$basetexturetransform"
+			"texturescrollrate"		"0.050000"
+			"texturescrollangle"		"0"
+		}
+	}
+	"$model"		"1"
+}

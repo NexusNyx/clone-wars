@@ -1,0 +1,7 @@
+LightmappedGeneric
+{
+	$basetexture "YumaProject/trainingwall2"
+	$surfaceprop Metalpanel
+
+	%keywords "starwars, yuma"
+}

@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+	"$basetexture"		"roadside/2003/goldieserverroom"
+	"$selfillum"		"1"
+	"$selfillummask"		"roadside/2003/goldieserverroom"
+	"$model"		"1"
+}

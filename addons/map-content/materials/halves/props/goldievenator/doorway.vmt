@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "halves\props\goldievenator\doorway"
+    "$nocull" "1"
+}

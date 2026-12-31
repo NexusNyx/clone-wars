@@ -1,0 +1,10 @@
+"UnlitGeneric"
+{
+	"$basetexture" "bananakin/2003/lightone"
+	
+	$decal 1
+	$decalscale	1
+	$translucent	1
+
+	"$surfaceprop" metal
+}

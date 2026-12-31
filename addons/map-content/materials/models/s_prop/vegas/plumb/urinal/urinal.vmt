@@ -1,0 +1,9 @@
+"VertexlitGeneric"
+{
+	"$basetexture"	"models/s_prop/vegas/plumb/urinal/urinal"
+	"$basealphaenvmapmask"		1
+	"$envmap"			"env_cubemap"
+	"$envmaptint"			"[0.7 0.6 0.45]"
+	"$alpha"				"1"
+
+}

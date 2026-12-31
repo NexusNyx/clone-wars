@@ -1,0 +1,5 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "roadside/2003/panel_texture_02"
+	"$surfaceprop" "metal"
+}

@@ -1,0 +1,10 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "shystudios/rb/industrial/rb_lift_floor"
+	"$bumpmap" "shystudios/rb/industrial/rb_lift_floor_nrm"
+	"$surfaceprop" "metal"
+	"$envmap" "env_cubemap"
+	"$normalmapalphaenvmapmask" "1"
+	"$envmaptint" "[ 0.3 0.3 0.3 ]"
+	"%keywords" "rb"
+}

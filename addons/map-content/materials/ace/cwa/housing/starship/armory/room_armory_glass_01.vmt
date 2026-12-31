@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "ace\cwa\housing\starship\armory\Room_Armory_Glass_01"
+	"$translucent" "1"
+	"$surfaceprop" "glass"
+}

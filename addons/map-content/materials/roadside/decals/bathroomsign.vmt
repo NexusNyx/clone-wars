@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+    {
+        "$basetexture" "roadside/decals/bathroomsign"
+		"$translucent" "1"
+		"$surfaceprop" "no_decal"
+    }

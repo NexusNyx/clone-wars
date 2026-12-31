@@ -1,0 +1,21 @@
+"VertexLitGeneric"
+
+//Model and texture created by LordTrilobite
+{
+	"$basetexture"			"lordtrilobite/starwars/props/Food_fruit_meiloorun"
+	"$bumpmap"			"lordtrilobite/starwars/props/Food_fruit_meiloorun_NRM"
+
+	"$normalmapalphaenvmapmask"	"1"
+
+	"$model"			"1"
+	"%notooltexture"		"1"
+
+	"$Phong"			"1"
+	"$PhongBoost"			"0.8"
+	"$phongexponent"		"2.8"
+	"$PhongFresnelRanges"		"[.05 .5 1]"
+
+	"$rimlight"			"1"
+	"$rimlightexponent"		"12"
+	"$rimlightboost"		"2.2"	
+}

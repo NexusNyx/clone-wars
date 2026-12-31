@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "nyx/icons/cis-roundel"
+	"$translucent" 1
+}
